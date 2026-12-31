@@ -1,92 +1,90 @@
 {
-  "updated_at": "2026-12-30 23:12:25",
-  "total_fetched": 26805,
-  "after_prefilter": 24156,
-  "unique_nodes": 7708,
-  "alive_nodes": 5391,
+  "updated_at": "2026-12-31 04:46:17",
+  "total_fetched": 27768,
+  "after_prefilter": 25086,
+  "unique_nodes": 8206,
+  "alive_nodes": 5915,
   "latency_max_ms": 1500,
   "tcp_timeout": 3.5,
   "max_output_nodes": 8000,
   "country_stats": {
-    "AE": 68,
-    "AL": 1,
-    "AQ": 1,
-    "AR": 6,
-    "AT": 20,
-    "AU": 7,
+    "AE": 71,
+    "AL": 2,
+    "AR": 5,
+    "AT": 21,
+    "AU": 8,
     "BD": 6,
-    "BE": 78,
+    "BE": 80,
     "BG": 20,
-    "BH": 1,
-    "BR": 44,
-    "CA": 121,
-    "CH": 64,
+    "BR": 43,
+    "CA": 118,
+    "CH": 68,
     "CL": 5,
     "CLOUDFLARE": 30,
-    "CLOUDFRONT": 6,
+    "CLOUDFRONT": 9,
     "CN": 3,
     "CO": 6,
     "CZ": 6,
-    "DE": 368,
+    "DE": 366,
     "DK": 5,
-    "EE": 16,
-    "EG": 6,
-    "ES": 45,
+    "EE": 17,
+    "EG": 7,
+    "ES": 42,
     "FASTLY": 13,
-    "FI": 28,
-    "FR": 352,
-    "GB": 467,
-    "GOOGLE": 4,
+    "FI": 26,
+    "FR": 390,
+    "GB": 470,
+    "GOOGLE": 3,
     "GR": 6,
-    "HK": 36,
+    "HK": 42,
     "HR": 7,
-    "HU": 5,
+    "HU": 6,
     "ID": 8,
-    "IE": 11,
-    "IL": 10,
+    "IE": 12,
+    "IL": 9,
     "IN": 13,
-    "IR": 10,
-    "IS": 9,
-    "IT": 92,
-    "JP": 121,
+    "IR": 18,
+    "IS": 11,
+    "IT": 95,
+    "JP": 132,
     "KH": 7,
-    "KR": 44,
-    "KZ": 10,
+    "KR": 42,
+    "KZ": 11,
     "LK": 8,
-    "LT": 17,
-    "LU": 10,
-    "LV": 20,
+    "LT": 20,
+    "LU": 9,
+    "LV": 24,
     "MD": 10,
-    "MX": 18,
+    "MX": 21,
     "MY": 8,
     "NG": 6,
-    "NL": 229,
+    "NL": 230,
     "NO": 13,
     "NP": 6,
     "NZ": 8,
     "OM": 1,
-    "PE": 6,
+    "PE": 7,
     "PH": 8,
-    "PL": 51,
+    "PL": 52,
     "PT": 10,
-    "RO": 16,
-    "RS": 8,
-    "RU": 40,
+    "RO": 12,
+    "RS": 7,
+    "RU": 34,
     "SA": 2,
-    "SC": 7,
-    "SE": 27,
-    "SG": 92,
-    "SK": 7,
+    "SC": 4,
+    "SE": 32,
+    "SG": 89,
+    "SK": 10,
     "TH": 11,
-    "TJ": 8,
+    "TJ": 7,
     "TM": 8,
-    "TR": 12,
-    "TW": 11,
-    "UA": 69,
-    "US": 2150,
-    "VN": 5,
+    "TR": 6,
+    "TW": 14,
+    "UA": 67,
+    "US": 2161,
+    "VN": 6,
     "ZA": 9,
-    "XX": 5
+    "XX": 4
   },
   "sources": [
     {
@@ -106,90 +104,10 @@
       "priority": 65
     },
     {
-      "name": "Mahdi0024/ProxyCollector",
-      "count": 2207,
-      "raw_count": 2207,
-      "trimmed": 0,
-      "status": "ok",
-      "priority": 85
-    },
-    {
-      "name": "cbusifabcap/daily_free_vpn",
-      "count": 3825,
-      "raw_count": 3825,
-      "trimmed": 0,
-      "status": "ok",
-      "priority": 90
-    },
-    {
-      "name": "0xRadikal/Free-v2ray-Configs-fast",
-      "count": 1000,
-      "raw_count": 3678,
-      "trimmed": 2678,
-      "status": "ok",
-      "priority": 96
-    },
-    {
-      "name": "ermaozi/get_subscribe",
-      "count": 444,
-      "raw_count": 444,
-      "trimmed": 0,
-      "status": "ok",
-      "priority": 50
-    },
-    {
-      "name": "Danialsamadi/v2go",
-      "count": 1500,
-      "raw_count": 2145,
-      "trimmed": 645,
-      "status": "ok",
-      "priority": 90
-    },
-    {
-      "name": "chengaopan/AutoMergePublicNodes",
-      "count": 349,
-      "raw_count": 349,
-      "trimmed": 0,
-      "status": "ok",
-      "priority": 55
-    },
-    {
-      "name": "ALIILAPRO/v2rayNG-Config",
-      "count": 2818,
-      "raw_count": 2818,
-      "trimmed": 0,
-      "status": "ok",
-      "priority": 80
-    },
-    {
-      "name": "MhdiTaheri/V2rayCollector",
-      "count": 1500,
-      "raw_count": 1759,
-      "trimmed": 259,
-      "status": "ok",
-      "priority": 60
-    },
-    {
-      "name": "roosterkid/openproxylist",
-      "count": 150,
-      "raw_count": 150,
-      "trimmed": 0,
-      "status": "ok",
-      "priority": 40
-    },
-    {
-      "name": "0xRadikal/Free-v2ray-Configs",
-      "count": 3000,
-      "raw_count": 4075,
-      "trimmed": 1075,
-      "status": "ok",
-      "priority": 95
-    },
-    {
       "name": "barry-far/V2ray-Config",
       "count": 2500,
-      "raw_count": 8301,
-      "trimmed": 5801,
+      "raw_count": 8127,
+      "trimmed": 5627,
       "status": "ok",
       "priority": 70
     },
@@ -202,12 +120,84 @@
       "priority": 92
     },
     {
-      "name": "PuddinCat/BestClash",
-      "count": 11,
-      "raw_count": 11,
+      "name": "Mahdi0024/ProxyCollector",
+      "count": 2458,
+      "raw_count": 2458,
       "trimmed": 0,
       "status": "ok",
-      "priority": 30
+      "priority": 85
+    },
+    {
+      "name": "MhdiTaheri/V2rayCollector",
+      "count": 1500,
+      "raw_count": 1759,
+      "trimmed": 259,
+      "status": "ok",
+      "priority": 60
+    },
+    {
+      "name": "ermaozi/get_subscribe",
+      "count": 391,
+      "raw_count": 391,
+      "trimmed": 0,
+      "status": "ok",
+      "priority": 50
+    },
+    {
+      "name": "0xRadikal/Free-v2ray-Configs",
+      "count": 3000,
+      "raw_count": 4163,
+      "trimmed": 1163,
+      "status": "ok",
+      "priority": 95
+    },
+    {
+      "name": "chengaopan/AutoMergePublicNodes",
+      "count": 346,
+      "raw_count": 346,
+      "trimmed": 0,
+      "status": "ok",
+      "priority": 55
+    },
+    {
+      "name": "roosterkid/openproxylist",
+      "count": 150,
+      "raw_count": 150,
+      "trimmed": 0,
+      "status": "ok",
+      "priority": 40
+    },
+    {
+      "name": "0xRadikal/Free-v2ray-Configs-light",
+      "count": 3000,
+      "raw_count": 6227,
+      "trimmed": 3227,
+      "status": "ok",
+      "priority": 94
+    },
+    {
+      "name": "Danialsamadi/v2go",
+      "count": 1500,
+      "raw_count": 2145,
+      "trimmed": 645,
+      "status": "ok",
+      "priority": 90
+    },
+    {
+      "name": "cbusifabcap/daily_free_vpn",
+      "count": 4595,
+      "raw_count": 4595,
+      "trimmed": 0,
+      "status": "ok",
+      "priority": 90
+    },
+    {
+      "name": "ALIILAPRO/v2rayNG-Config",
+      "count": 2816,
+      "raw_count": 2816,
+      "trimmed": 0,
+      "status": "ok",
+      "priority": 80
     },
     {
       "name": "NiREvil/vless",
@@ -218,44 +208,20 @@
       "priority": 35
     },
     {
-      "name": "0xRadikal/Free-v2ray-Configs-light",
-      "count": 3000,
-      "raw_count": 6112,
-      "trimmed": 3112,
+      "name": "PuddinCat/BestClash",
+      "count": 11,
+      "raw_count": 11,
+      "trimmed": 0,
       "status": "ok",
-      "priority": 94
+      "priority": 30
     },
     {
-      "name": "Epodonios/v2ray-configs",
-      "count": 0,
-      "raw_count": 0,
-      "trimmed": 0,
-      "status": "failed",
-      "priority": 75
-    },
-    {
-      "name": "ebrasha/free-v2ray-public-list-vless",
-      "count": 0,
-      "raw_count": 0,
-      "trimmed": 0,
-      "status": "failed",
-      "priority": 85
-    },
-    {
-      "name": "rtwo2/FastNodes-everything",
-      "count": 0,
-      "raw_count": 0,
-      "trimmed": 0,
-      "status": "failed",
-      "priority": 82
-    },
-    {
-      "name": "rtwo2/FastNodes-verified",
-      "count": 0,
-      "raw_count": 0,
-      "trimmed": 0,
-      "status": "failed",
-      "priority": 88
+      "name": "0xRadikal/Free-v2ray-Configs-fast",
+      "count": 1000,
+      "raw_count": 3734,
+      "trimmed": 2734,
+      "status": "ok",
+      "priority": 96
     },
     {
       "name": "ebrasha/free-v2ray-public-list-vmess",
@@ -266,12 +232,36 @@
       "priority": 80
     },
     {
-      "name": "Barabama/v2rayshare",
+      "name": "ebrasha/free-v2ray-public-list-vless",
       "count": 0,
       "raw_count": 0,
       "trimmed": 0,
       "status": "failed",
-      "priority": 45
+      "priority": 85
+    },
+    {
+      "name": "Epodonios/v2ray-configs",
+      "count": 0,
+      "raw_count": 0,
+      "trimmed": 0,
+      "status": "failed",
+      "priority": 75
+    },
+    {
+      "name": "rtwo2/FastNodes-verified",
+      "count": 0,
+      "raw_count": 0,
+      "trimmed": 0,
+      "status": "failed",
+      "priority": 88
+    },
+    {
+      "name": "rtwo2/FastNodes-everything",
+      "count": 0,
+      "raw_count": 0,
+      "trimmed": 0,
+      "status": "failed",
+      "priority": 82
     },
     {
       "name": "rtwo2/FastNodes-top",
@@ -282,6 +272,14 @@
       "priority": 85
     },
     {
+      "name": "Barabama/nodefree",
+      "count": 0,
+      "raw_count": 0,
+      "trimmed": 0,
+      "status": "failed",
+      "priority": 45
+    },
+    {
       "name": "Barabama/yudou66",
       "count": 0,
       "raw_count": 0,
@@ -290,7 +288,7 @@
       "priority": 50
     },
     {
-      "name": "Barabama/nodefree",
+      "name": "Barabama/v2rayshare",
       "count": 0,
       "raw_count": 0,
       "trimmed": 0,
